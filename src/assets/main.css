@@ -1,0 +1,58 @@
+
+@import "tailwindcss";
+
+@theme {
+  /* Simple Kits - Navy */
+  --color-brand-50: #F1F4F8;
+  --color-brand-100: #E1E7EF;
+  --color-brand-200: #C4CFDE;
+  --color-brand-300: #9BAEC4;
+  --color-brand-400: #7189A7;
+  --color-brand-500: #4F6788;
+  --color-brand-600: #354D70;
+  --color-brand-700: #243957;
+  --color-brand-800: #1B2C44;
+  --color-brand-900: #152238;
+
+  --color-brand: #152238;
+  --color-surface: #EEEEEE;
+
+  /* Semantic colors */
+  --color-success: #16A34A;
+  --color-warning: #D97706;
+  --color-danger: #DC2626;
+  --color-info: #0284C7;
+
+  /* Typography */
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+
+  /* Radius */
+  --radius-card: 0.75rem;
+  --radius-control: 0.5rem;
+}
+
+/* Global styles */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-neutral-900 antialiased;
+    font-family: var(--font-sans);
+  }
+
+  button{
+    cursor: pointer;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+    border: none;
+    outline: none;
+  }
+}
